@@ -104,22 +104,22 @@ function speak(text) {
     msg = msg.toLowerCase();
 
     if (msg.includes("name")) {
-      return "Hi, I am Nahida Athanikar Nadaf.";
+      return "Hi, I am Tanu Yadav.";
     }
 
     if (msg.includes("tell me about yourself") || msg.includes("about you")) {
-    return "I am Nahida Athanikar Nadaf, a final year Computer Science and Engineering student with strong expertise in full stack development and artificial intelligence. I build scalable web applications using the MERN stack and integrate AI into real world solutions.";
+    return "I am Tanu Yadav, a final year Information Technology student with strong expertise in full stack development and artificial intelligence. I build scalable web applications using the MERN stack and integrate AI into real world solutions.";
   }
 
   if (msg.includes("skills") || msg.includes("technologies")) {
     return "My technical skills include React, Next.js, Node.js, Express, MongoDB, PostgreSQL, Supabase, and AI API integrations. I also work with tools like Git, Postman, Render and Vercel.";
   }
 
-  if (msg.includes("projects")) {
+  if (msg.includes("projects") || msg.includes("tell me about your")) {
     return "My key projects include RK Motors, an AI powered car marketplace, WanderNest travel booking platform, and an AI Code Reviewer that provides real time intelligent feedback.";
   }
 
-  if (msg.includes("CGPA")) {
+  if (msg.includes("CGPA") || msg.includes("tell me your") ) {
     return "My current CGPA is 8 point 6 in Information Technology.";
   }
 
@@ -127,7 +127,7 @@ function speak(text) {
     return "You should consider hiring me because I combine strong technical foundations with practical AI driven project experience and a focus on clean scalable development.";
   }
 
-  if (msg.includes("strength")) {
+  if (msg.includes("strength") || msg.includes("tell me your")) {
     return "My strongest area is building full stack applications enhanced with artificial intelligence features.";
   }
 
@@ -135,7 +135,7 @@ function speak(text) {
     return "My goal is to grow as a software engineer specializing in intelligent systems and scalable application development.";
   }
 
-  if (msg.includes("contact")) {
+  if (msg.includes("contact detail") || msg.includes("tell me your")) {
     return "You can connect with me through LinkedIn or email, both available in my portfolio.";
   }
 
